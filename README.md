@@ -1,6 +1,6 @@
 # Thông báo: danh sách đăng ký lớp Olympic Giải tích 2026-2027
    * https://docs.google.com/spreadsheets/d/1QXchNNxjdj0UyJigWoUwYUTI-zEFrdot/edit?usp=sharing&ouid=115205644372392414803&rtpof=true&sd=true
-   * abc
+   * Hiện tại do thầy bận một số việc nên trước chủ nhật 03/01/2027 mới thêm các bạn vào hệ thống. Khi nào xong sẽ thông báo trên này. Các bạn đăng nhập lần theo theo hướng dẫn trên trang đăng nhập.
 
 # Mô tả
 * Đây là kho lưu trữ tài liệu luyện thi Olympic sinh viên toàn quốc
@@ -10,3 +10,4 @@
 
 * Link tham khảo
    https://kskedlaya.org/putnam-archive/
+ 
